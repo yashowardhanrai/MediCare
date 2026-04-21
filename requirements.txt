@@ -1,0 +1,15 @@
+typing-extensions
+tqdm
+scikit-learn
+scipy
+huggingface-hub
+streamlit==1.44.1
+openai==1.76.0
+langgraph==0.2.66
+langchain==0.3.25
+langchain-core==0.3.59
+langchain-community==0.3.24
+chromadb==0.5.23
+sentence-transformers==3.4.1
+python-dotenv==1.0.1
+pydantic==2.11.3
